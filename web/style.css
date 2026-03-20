@@ -1,0 +1,27 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #000; /* Dark Theme Base */
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.output_canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    /* We don't mirror the canvas via CSS because it flips our text context. */
+    /* Instead mirroring is handled directly via 2D Context in JS during backgroundImage rendering */
+}

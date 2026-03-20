@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ultimate Hologram UI</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- MediaPipe scripts via CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/control_utils/control_utils.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <!-- Dark aesthetic UI overall -->
+    <div class="container">
+        <!-- Hidden video element -->
+        <video class="input_video" style="display: none;" playsinline></video>
+        <!-- Canvas for drawing the Tony Stark Hologram UI -->
+        <canvas class="output_canvas"></canvas>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
